@@ -1,0 +1,149 @@
+DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIRUSES.ORG.RE.DIANURANIUM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            background-color: #f0f0f0;
+            transition: background-color 0.5s ease;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            background-color: #fff;
+            position: relative;
+            z-index: 1;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #ff4444;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin: 5px;
+        }
+        button:hover {
+            background-color: #cc0000;
+        }
+        #stopPrank {
+            background-color: #4CAF50;
+        }
+        #stopPrank:hover {
+            background-color: #45a049;
+        }
+        .blink {
+            animation: blink 0.5s infinite;
+        }
+        @keyframes blink {
+            0% { background-color: #f0f0f0; }
+            50% { background-color: #ff0000; }
+            100% { background-color: #f0f0f0; }
+        }
+        /* Style untuk pesan peringatan */
+        #warningMessage {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 24px;
+            font-weight: bold;
+            color: GREEN;
+            text-shadow: 2px 2px 4px #000;
+            z-index: 100;
+            display: none; /* Sembunyikan awalnya */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>NGAPAIN KE SINI REK? LU MAU HP LU RUSAK KAH?[WEBSITE DIBUAT OLEH DIAN.URANIUM]</h1>
+        <p>MAU KLIK TOMBOL DIBAWAH INI KAH BANGSAT? KLIK AJA SU</p>
+        <button id="startPrank">TOMBOL AMBATUKAM</button>
+        <button id="style="display: none;">KASIAN, WKWKWK
+    </div>
+
+    <!-- Pesan peringatan yang akan muncul -->
+    <div id="warningMessage">⚠️ FOTO,DATA,EMAIL MU UDH KU AMBIL, WKWKWK ⚠️</div>
+
+    <script>
+        // Elemen DOM
+        const startPrankBtn = document.getElementById('startPrank');
+        const stopPrankBtn = document.getElementById('stopPrank');
+        const body = document.body;
+        const warningMessageEl = document.getElementById('warningMessage');
+
+        // Variabel untuk menyimpan interval prank
+        let alertInterval;
+        let cursorInterval;
+        let blinkInterval;
+        let warningInterval;
+
+        // Fungsi untuk menampilkan pesan peringatan palsu
+        function showFakeAlert() {
+            alert("SI ANJING BODO BANGET, ,FOTO LU GW S3BAR,DATA MU SAMA KU.File.crash.out.virus.detected");
+        }
+
+        // Fungsi untuk menggerakkan kursor sendiri
+        function moveCursor() {
+            const x = Math.floor(Math.random() * window.innerWidth);
+            const y = Math.floor(Math.random() * window.innerHeight);
+            window.scrollTo(x, y);
+        }
+
+        // Fungsi untuk mengaktifkan efek berkedip dan pesan peringatan
+        function toggleBlinkAndWarning() {
+            body.classList.toggle('blink');
+            // Tampilkan/sembunyikan pesan peringatan bersamaan dengan kedipan
+            if (body.classList.contains('blink')) {
+                warningMessageEl.style.display = 'block';
+            } else {
+                warningMessageEl.style.display = 'none';
+            }
+        }
+
+        // Mulai prank saat tombol diklik
+        startPrankBtn.addEventListener('click', () => {
+            // Tampilkan pesan peringatan setiap 1 detik
+            alertInterval = setInterval(showFakeAlert, 3000);
+
+            // Gerakkan kursor setiap 0.5 detik
+            cursorInterval = setInterval(moveCursor, 1000);
+
+            // Efek berkedip dan pesan peringatan setiap 0.5 detik
+            blinkInterval = setInterval(toggleBlinkAndWarning, 500);
+
+            // Ubah tampilan tombol
+            startPrankBtn.style.display = 'none';
+            stopPrankBtn.style.display = 'inline-block';
+        });
+
+        // Hentikan prank saat tombol diklik
+        stopPrankBtn.addEventListener('click', () => {
+            // Hentikan semua interval
+            clearInterval(alertInterval);
+            clearInterval(cursorInterval);
+            clearInterval(blinkInterval);
+            clearInterval(warningInterval);
+
+            // Kembalikan tampilan ke semula
+            body.classList.remove('blink');
+            warningMessageEl.style.display = 'none';
+
+            // Ubah tampilan tombol
+            startPrankBtn.style.display = 'inline-block';
+            stopPrankBtn.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
+KASIAN!
